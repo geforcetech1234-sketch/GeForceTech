@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GeForceTech: gaming, hardware, placas de video e historia de la tecnología.">
+<title>www.geforcetech.com | Tecnología & Gaming</title>
+<style>
+:root{--bg:#080b09;--panel:#111813;--panel2:#17231a;--green:#76ff3b;--muted:#a7b4aa;--line:#2a3a2e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#19351e 0,transparent 35%),var(--bg);color:#f4f7f4;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080b0aee;backdrop-filter:blur(14px);border-bottom:1px solid #1c2a20}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:21px;font-weight:950;letter-spacing:-.8px}.brand span{color:var(--green)}
+.navlinks{display:flex;gap:22px;color:#c4cec7;font-size:14px}.navlinks a:hover{color:var(--green)}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 11px}
+.hero{padding:82px 0 68px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}.eyebrow,.kicker{color:var(--green);font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+.dot{display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 14px var(--green);margin-right:8px}
+h1{font-size:clamp(44px,6vw,76px);line-height:.99;letter-spacing:-4px;margin:19px 0}h1 span{color:var(--green);text-shadow:0 0 32px #76ff3b40}
+.lead{font-size:17px;line-height:1.7;color:#aebbb2;max-width:560px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:10px;font-weight:850;font-size:14px;transition:.2s;cursor:pointer}
+.primary{background:var(--green);color:#071006}.primary:hover{transform:translateY(-3px);box-shadow:0 9px 30px #76ff3b35}.secondary{border:1px solid #405047;color:#e5eee7}.secondary:hover{border-color:var(--green);color:var(--green)}
+.visual{position:relative;min-height:340px;border:1px solid #29402d;border-radius:24px;overflow:hidden;background:linear-gradient(145deg,#17251b,#0c100e 60%);display:grid;place-items:center;box-shadow:0 25px 80px #0008}
+.visual:before,.visual:after{content:"";position:absolute;border:1px solid #76ff3b35;border-radius:50%;width:310px;height:310px}.visual:after{width:240px;height:240px}
+.gpu-art{position:relative;z-index:1;width:78%;height:150px;border-radius:18px;background:linear-gradient(135deg,#29352d,#0d110f);border:1px solid #607466;box-shadow:0 25px 45px #0009;transform:rotate(-8deg);display:flex;align-items:center;justify-content:space-around}
+.fan{width:94px;height:94px;border:7px solid #34443a;border-radius:50%;background:radial-gradient(circle,#76ff3b 0 7%,#18251c 9% 45%,#0b100d 47%);box-shadow:0 0 28px #76ff3b55}.gpu-label{font-weight:950;letter-spacing:2px;color:#dce9df;font-size:18px}.visual-caption{position:absolute;bottom:20px;left:22px;color:#9aaa9f;font-size:11px;letter-spacing:2px}
+section{padding:58px 0;scroll-margin-top:82px}.section-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+h2{font-size:clamp(28px,4vw,39px);letter-spacing:-1.5px;margin:8px 0 0}.sub{color:var(--muted);font-size:14px;line-height:1.65;max-width:490px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(150deg,#141d17,#0e1310);border:1px solid var(--line);border-radius:16px;padding:21px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#6abf4c}
+.card h3{margin:0 0 8px;font-size:17px}.card p{color:#a2afa5;font-size:13px;line-height:1.65;margin:0}.icon{width:40px;height:40px;display:grid;place-items:center;background:#203323;border:1px solid #365b39;border-radius:11px;font-size:20px;margin-bottom:16px}
+.game-card{min-height:155px}.rank{color:var(--green);font-weight:950;font-size:12px;letter-spacing:1px;margin-bottom:8px}.game-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.game-card.bad{border-color:#493232;background:linear-gradient(145deg,#211515,#111).}
+.game-card.bad .rank{color:#ff9a8c}.note{font-size:12px;color:#a5b2a8;line-height:1.6;margin-top:15px}
+.product-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.product{border:1px solid var(--line);background:#101712;border-radius:14px;padding:17px;display:flex;flex-direction:column;gap:8px}
+.product .type{font-size:10px;color:var(--green);font-weight:900;letter-spacing:1.5px;text-transform:uppercase}.product h3{font-size:16px;margin:0}.price{font-size:19px;font-weight:950;color:#f3f8f3}.seller{font-size:12px;color:#9eaca2}.product p{font-size:12px;color:#aab6ac;line-height:1.55;margin:0}.source{font-size:12px;color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.warning{border:1px solid #62512c;background:#211c10;color:#e6d8aa;padding:14px 16px;border-radius:12px;font-size:12px;line-height:1.6;margin:16px 0 22px}
+.gpu-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.gpu-row{display:flex;justify-content:space-between;gap:12px;padding:13px 15px;background:#101712;border:1px solid var(--line);border-radius:11px;font-size:13px}.gpu-row strong{color:var(--green);white-space:nowrap}
+.timeline{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.era{border-left:2px solid var(--green);padding:6px 14px 12px;background:linear-gradient(90deg,#142018,transparent);border-radius:0 10px 10px 0}.era .year{font-size:11px;color:var(--green);font-weight:900;letter-spacing:1px}.era h3{font-size:16px;margin:9px 0 7px}.era p{font-size:12px;color:#a7b4aa;line-height:1.6;margin:0}
+.tiktok{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px;border:1px solid #38513c;border-radius:18px;background:linear-gradient(110deg,#17271b,#101612)}.tiktok h2{font-size:25px}.tiktok p{color:#aab7ad;font-size:13px}
+footer{border-top:1px solid #1c2a20;padding:25px 0;color:#829087;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#dce8df}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding:60px 0 42px}.visual{min-height:260px}.grid,.product-grid,.game-grid,.gpu-list{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:71px;left:0;right:0;background:#080b0a;padding:20px 5%;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.section-top,.tiktok{align-items:flex-start;flex-direction:column}h1{letter-spacing:-2.5px}}
+@media(max-width:420px){.timeline{grid-template-columns:1fr}.gpu-row{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#inicio">www.GEFORCE<span>TECH</span>.com</a>
+<div class="navlinks" id="navlinks">
+<a href="#gaming">Gaming</a><a href="#hardware">Hardware</a><a href="#placas">Placas de video</a><a href="#innovacion">Innovación</a><a href="#tiktok">TikTok</a>
+</div><button class="menu" id="menu" aria-label="Abrir menú">☰</button>
+</nav></div></header>
+<main><div class="wrap">
+<section class="hero" id="inicio">
+<div><div class="eyebrow"><span class="dot"></span> Tecnología · Gaming · Hardware</div>
+<h1>EL FUTURO<br>ES <span>TECH.</span></h1>
+<p class="lead">Noticias, videojuegos, componentes y evolución tecnológica. Todo lo que te gusta del mundo digital, en un solo lugar.</p>
+<div class="actions"><a class="btn primary" href="#gaming">Explorar gaming ↗</a><a class="btn secondary" href="#hardware">Ver hardware</a></div></div>
+<div class="visual"><div class="gpu-art"><div class="fan"></div><div class="gpu-label">RTX / GEFORCE</div></div><div class="visual-caption">POWERED BY INNOVATION</div></div>
+</section>
+
+<section id="gaming">
+<div class="section-top"><div><div class="kicker">Gaming zone</div><h2>Los juegos que tenés que conocer.</h2></div><p class="sub">Listas orientativas: los gustos cambian según cada jugador, plataforma y género.</p></div>
+<div class="kicker" style="margin:0 0 13px">🏆 TOP 5 · RECOMENDADOS</div>
+<div class="grid">
+<article class="card game-card"><div class="rank">01 / TOP</div><h3>Minecraft</h3><p>Creatividad, exploración y construcción casi sin límites. Ideal para jugar a tu ritmo.</p></article>
+<article class="card game-card"><div class="rank">02 / TOP</div><h3>Fortnite</h3><p>Acción, eventos, modos creativos y partidas con amigos.</p></article>
+<article class="card game-card"><div class="rank">03 / TOP</div><h3>Roblox</h3><p>Una enorme variedad de experiencias creadas por la comunidad.</p></article>
+<article class="card game-card"><div class="rank">04 / TOP</div><h3>Rocket League</h3><p>Fútbol con autos: partidas rápidas y mucha habilidad.</p></article>
+<article class="card game-card"><div class="rank">05 / TOP</div><h3>Valorant</h3><p>Competitivo por equipos, estrategia y precisión.</p></article>
+</div>
+<div class="kicker" style="margin:28px 0 13px;color:#ff9a8c">👎 5 JUEGOS CON RECEPCIÓN MUY NEGATIVA</div>
+<div class="game-grid">
+<article class="card game-card bad"><div class="rank">01 / POLÉMICO</div><h3>Concord</h3><p>Recibió críticas por su propuesta y tuvo una trayectoria comercial muy corta.</p></article>
+<article class="card game-card bad"><div class="rank">02 / POLÉMICO</div><h3>The Lord of the Rings: Gollum</h3><p>Fue muy criticado por problemas técnicos y decisiones de diseño.</p></article>
+<article class="card game-card bad"><div class="rank">03 / POLÉMICO</div><h3>The Day Before</h3><p>Generó mucha decepción por la diferencia entre expectativas y resultado.</p></article>
+<article class="card game-card bad"><div class="rank">04 / POLÉMICO</div><h3>Skull Island: Rise of Kong</h3><p>Recibió reseñas desfavorables por su presentación y jugabilidad.</p></article>
+<article class="card game-card bad"><div class="rank">05 / POLÉMICO</div><h3>The Walking Dead: Destinies</h3><p>Fue señalado por su acabado técnico y ejecución general.</p></article>
+</div>
+<p class="note">“Peores” no significa que nadie pueda disfrutarlos: es una selección de títulos que tuvieron recepción crítica especialmente negativa, no una verdad universal.</p>
+</section>
+
+<section id="hardware">
+<div class="section-top"><div><div class="kicker">Hardware económico · Argentina</div><h2>Componentes para arrancar.</h2></div><p class="sub">Selección de opciones económicas encontradas en referencias de precios consultadas el 27/12/2026.</p></div>
+<div class="warning"><strong>Ojo antes de comprar:</strong> los precios cambian y puede variar el stock. Revisá compatibilidad, garantía y costo final. El Ryzen 3 3200G tiene gráficos integrados; la compatibilidad con una mother A520 puede depender de la versión de BIOS. Confirmalo con la tienda antes de comprar. Esta selección es de bajo costo, no una PC gamer potente.</div>
+<div class="product-grid">
+<article class="product"><div class="type">Procesador económico</div><h3>AMD Ryzen 3 3200G</h3><div class="price">Desde $97.678</div><div class="seller">Chiphead · precio publicado en catálogo</div><p>Incluye gráficos integrados Radeon Vega, así que permite armar una PC básica sin placa de video dedicada.</p><a class="source" href="https://chiphead.com.ar/c/arma-tu-pc.html" target="_blank" rel="noopener">Ver catálogo y disponibilidad ↗</a></article>
+<article class="product"><div class="type">Memoria RAM</div><h3>X-Micro DDR4 3200 MHz · 16 GB</h3><div class="price">Desde $194.999</div><div class="seller">Mexx · precio de referencia</div><p>Una capacidad inicial razonable para uso general. Verificá que sea DIMM de escritorio y compatible con la mother.</p><a class="source" href="https://www.mexx.com.ar/" target="_blank" rel="noopener">Visitar tienda ↗</a></article>
+<article class="product"><div class="type">Almacenamiento SSD</div><h3>Raptor Legacy M.2 NVMe · 512 GB</h3><div class="price">Desde $158.880</div><div class="seller">XT-PC · precio de referencia</div><p>Formato M.2 NVMe. Comprobá que la placa madre tenga ranura M.2 compatible.</p><a class="source" href="https://xt-pc.com.ar/" target="_blank" rel="noopener">Visitar tienda ↗</a></article>
+<article class="product"><div class="type">Motherboard</div><h3>ASUS Prime A520M-K · AM4</h3><div class="price">Desde $84.434</div><div class="seller">Insumos Acuario · precio de referencia</div><p>Socket AM4 y memoria DDR4. Confirmá BIOS para el procesador elegido antes de comprar.</p><a class="source" href="https://www.insumosacuario.com.ar/" target="_blank" rel="noopener">Visitar tienda ↗</a></article>
+<article class="product"><div class="type">Gabinete / torre para PC</div><h3>LNZ M11 · 3 ventiladores RGB</h3><div class="price">Desde $46.350</div><div class="seller">Compufanstore · precio de referencia</div><p>Alternativa económica con iluminación. Revisá medidas y espacio para la placa de video que quieras agregar.</p><a class="source" href="https://compufanstore.com.ar/" target="_blank" rel="noopener">Visitar tienda ↗</a></article>
+<article class="product"><div class="type">Monitor económico</div><h3>Monitor 24″ Full HD</h3><div class="price">Desde $139.999</div><div class="seller">Global Ecom · precio de referencia</div><p>Opción básica para empezar. Revisá entradas HDMI/VGA, garantía y tasa de refresco exacta.</p><a class="source" href="https://www.globalecom.com.ar/" target="_blank" rel="noopener">Visitar tienda ↗</a></article>
+</div>
+<p class="note">Los valores son referencias de listados relevados, no cotizaciones garantizadas. No sumé un total porque hay que confirmar stock, variantes y compatibilidad de cada pieza.</p>
+</section>
+
+<section id="placas">
+<div class="section-top"><div><div class="kicker">GPU ranking de precios</div><h2>Placas de video: de menor a mayor.</h2></div><p class="sub">Precios “desde” relevados en un comparador argentino. Se mezclan generaciones y rendimientos muy distintos.</p></div>
+<div class="warning">El precio más bajo no siempre conviene: algunas placas antiguas pueden rendir poco o tener soporte limitado. Compará pruebas de rendimiento, memoria de video, consumo y garantía antes de elegir.</div>
+<div class="gpu-list">
+<div class="gpu-row"><span>AMD Radeon RX 550</span><strong>$190.500</strong></div>
+<div class="gpu-row"><span>AMD Radeon RX 580</span><strong>$254.600</strong></div>
+<div class="gpu-row"><span>AMD Radeon RX 560</span><strong>$269.990</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 3050</span><strong>$509.990</strong></div>
+<div class="gpu-row"><span>Intel Arc B570</span><strong>$589.990</strong></div>
+<div class="gpu-row"><span>AMD Radeon RX 7600</span><strong>$652.550</strong></div>
+<div class="gpu-row"><span>Intel Arc B580</span><strong>$692.000</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5050</span><strong>$731.200</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5060</span><strong>$927.750</strong></div>
+<div class="gpu-row"><span>AMD Radeon RX 9060 XT</span><strong>$999.990</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5060 Ti</span><strong>$1.021.350</strong></div>
+<div class="gpu-row"><span>AMD Radeon RX 9070</span><strong>$1.496.400</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5070</span><strong>$1.724.750</strong></div>
+<div class="gpu-row"><span>AMD Radeon RX 9070 XT</span><strong>$1.755.300</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5070 Ti</span><strong>$2.608.350</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5080</span><strong>$3.499.990</strong></div>
+<div class="gpu-row"><span>NVIDIA GeForce RTX 5090</span><strong>$14.900.000</strong></div>
+</div>
+<p class="note">Precios orientativos publicados por DF Gaming; pueden cambiar, y algunas variantes pueden no estar disponibles. La lista está ordenada por precio, no por potencia.</p>
+<a class="source" href="https://dfgaming.com.ar/precios" target="_blank" rel="noopener">Consultar precios actualizados de placas y procesadores ↗</a>
+</section>
+
+<section id="innovacion">
+<div class="section-top"><div><div class="kicker">Antes y ahora</div><h2>La evolución de la tecnología.</h2></div><p class="sub">De máquinas enormes y conexiones lentas a computadoras potentes, inteligencia artificial y dispositivos conectados.</p></div>
+<div class="timeline">
+<article class="era"><div class="year">AÑOS 1940–1960</div><h3>Las primeras computadoras</h3><p>Equipos gigantes, costosos y usados principalmente en investigación y cálculos científicos.</p></article>
+<article class="era"><div class="year">AÑOS 1970–1990</div><h3>La PC llega a más hogares</h3><p>Aparecen computadoras personales, sistemas operativos más accesibles y videojuegos domésticos.</p></article>
+<article class="era"><div class="year">AÑOS 2000–2010</div><h3>Internet y mundo móvil</h3><p>Se expanden la banda ancha, los celulares inteligentes, las redes sociales y el juego online.</p></article>
+<article class="era"><div class="year">AÑOS 2020–HOY</div><h3>IA, nube y gráficos avanzados</h3><p>La inteligencia artificial, el ray tracing, la realidad virtual y la computación en la nube transforman cómo trabajamos y jugamos.</p></article>
+</div>
+</section>
+
+<section id="tiktok">
+<div class="tiktok"><div><div class="kicker">Seguime en redes</div><h2>GeForceTech también está en TikTok.</h2><p>Entrá a mi cuenta y descubrí más contenido de tecnología y gaming.</p></div>
+<a class="btn primary" href="https://www.tiktok.com/@nvidia_gaming4k?lang=es" target="_blank" rel="noopener">♪ Ir a mi TikTok ↗</a></div>
+</section>
+</div></main>
+<footer><div class="wrap foot"><strong>www.geforcetech.com</strong><span>© 2026 GeForceTech · Tecnología para todos.</span><span>Hecho con ⚡ en Argentina</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
